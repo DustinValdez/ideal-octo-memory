@@ -1,0 +1,10 @@
+ALGORITMO DE NÚMEROS INVERTIDOS
+
+1. Iniciar el programa.
+2. Solicitar al usuario un número entero de cuatro dígitos.
+3. Verificar que el número esté entre 1000 y 9999.
+4. Si el número no es válido, solicitarlo nuevamente.
+5. Separar los cuatro dígitos del número.
+6. Colocar los dígitos en orden inverso.
+7. Mostrar el número invertido en pantalla.
+8. Finalizar el programa.
