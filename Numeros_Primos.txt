@@ -1,0 +1,9 @@
+ALGORITMO DE NÚMEROS PRIMOS
+
+1. Iniciar el programa.
+2. Solicitar al usuario un número entero.
+3. Si el número es menor o igual a 1, indicar que no es primo.
+4. Si el número es mayor a 1, comprobar si es divisible entre algún número desde 2 hasta el número ingresado menos 1.
+5. Si existe un divisor exacto, indicar que el número no es primo.
+6. Si no existe ningún divisor exacto, indicar que el número sí es primo.
+7. Finalizar el programa.
