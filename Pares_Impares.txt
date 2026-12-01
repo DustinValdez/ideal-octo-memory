@@ -1,0 +1,11 @@
+ALGORITMO DE NÚMEROS PARES E IMPARES
+
+1. Iniciar el programa.
+2. Establecer un contador en 0.
+3. Solicitar al usuario un número entero.
+4. Dividir el número entre 2 y obtener el residuo.
+5. Si el residuo es igual a 0, indicar que el número es par.
+6. Si el residuo es diferente de 0, indicar que el número es impar.
+7. Aumentar el contador en 1.
+8. Repetir el proceso hasta ingresar los 10 números.
+9. Finalizar el programa.
